@@ -61,10 +61,13 @@ Observa-se que a Tarefa 3 apresenta, de forma geral, os menores tempos médios d
 Quanto menor o coeficiente de variação, mais equilibrada é a distribuição das refeições entre os filósofos. Nesse aspecto, as Tarefas 3 e 4 apresentam resultados significativamente melhores do que a Tarefa 2, indicando menor risco de starvation.
 
 5. Análise Comparativa
+
 A comparação entre as soluções evidencia diferentes compromissos de projeto. A Tarefa 2 se destaca pelo alto desempenho e simplicidade, mas não garante justiça total. A Tarefa 3 apresenta um bom equilíbrio entre controle e desempenho, reduzindo significativamente a desigualdade entre os filósofos. Já a Tarefa 4 prioriza a correção e a previsibilidade, garantindo ausência de deadlock e starvation, ao custo de maior complexidade e menor throughput.
 
 6. Conclusão
+
 O estudo das diferentes soluções para o problema do Jantar dos Filósofos demonstrou, de forma prática, como as estratégias de sincronização influenciam diretamente o comportamento de sistemas concorrentes. A Tarefa 1 cumpriu seu papel ao evidenciar os riscos de uma abordagem ingênua, enquanto as Tarefas 2, 3 e 4 mostraram diferentes caminhos para lidar com esses desafios.
 
 A Tarefa 2 mostrou-se adequada para cenários em que o desempenho é prioritário e a simplicidade é desejável. A Tarefa 3 apresentou um equilíbrio interessante entre eficiência e justiça, sendo uma alternativa robusta para muitos sistemas concorrentes. Por fim, a Tarefa 4 destacou-se pela garantia explícita de fairness e ausência de starvation, sendo mais indicada para sistemas críticos que exigem comportamento determinístico.
 Conclui-se, portanto, que a escolha da solução mais adequada depende diretamente dos requisitos do sistema, reforçando a importância de compreender profundamente os mecanismos de sincronização antes de aplicá-los em ambientes reais.
+
